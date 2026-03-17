@@ -34,3 +34,4 @@ new functions and build new components!
 ## Submission
 
 Please submit the link to your public GitHub repository.
+# fitness-trackr
